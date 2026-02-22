@@ -1,0 +1,97 @@
+Cybersecurity Frameworks and OWASP
+
+Cybersecurity frameworks are structured sets of guidelines, best practices, and controls designed to help organizations manage risk, protect digital assets, and establish effective governance over information technology. These frameworks provide standardized approaches to security management, risk mitigation, compliance, and operational resilience.
+
+They do not replace technical tools such as firewalls or intrusion detection systems. Instead, they define strategic and operational structures that guide how security should be implemented and managed.
+
+COBIT (Control Objectives for Information and Related Technologies)
+
+Developed by ISACA, COBIT is a governance and management framework for enterprise IT.
+
+Its primary objective is to align IT processes with business goals while ensuring risk management, regulatory compliance, and value delivery.
+
+COBIT provides:
+
+Governance and management objectives
+
+Process capability models
+
+Performance measurement structures
+
+Risk and control mapping
+
+It is widely used in large enterprises and audit environments to ensure IT governance maturity and accountability.
+
+NIST Cybersecurity Framework (CSF)
+
+The National Institute of Standards and Technology developed the NIST Cybersecurity Framework in response to the growing number of cyber threats targeting critical infrastructure and private organizations.
+
+The framework provides a risk-based approach to managing cybersecurity.
+
+It is structured around five core functions:
+
+Identify
+
+Protect
+
+Detect
+
+Respond
+
+Recover
+
+These functions create a lifecycle model that allows organizations to continuously assess, improve, and mature their cybersecurity posture.
+
+The NIST CSF is internationally recognized and frequently adopted as a baseline reference for cybersecurity governance.
+
+CIS Controls
+
+The Center for Internet Security developed the CIS Controls as a prioritized set of technical security best practices.
+
+Unlike high-level governance frameworks, CIS Controls focus on actionable implementation steps.
+
+Examples include:
+
+Asset inventory and control
+
+Secure configuration management
+
+Continuous vulnerability management
+
+Controlled use of administrative privileges
+
+Security monitoring and logging
+
+The controls are organized into implementation groups, allowing organizations to apply them according to their size, complexity, and risk profile.
+
+OWASP (Open Web Application Security Project)
+
+OWASP is an international nonprofit organization dedicated to improving software and web application security.
+
+It provides open-source resources, tools, documentation, and community-driven research.
+
+Its most well-known initiative is the OWASP Top 10, a periodically updated list of the most critical web application security risks.
+
+Common vulnerabilities listed include:
+
+Injection
+
+Broken Access Control
+
+Security Misconfiguration
+
+Cross-Site Scripting (XSS)
+
+Cryptographic Failures
+
+OWASP serves as a practical reference for developers, security engineers, and penetration testers aiming to reduce application-layer vulnerabilities.
+
+Strategic Comparison
+
+COBIT focuses on enterprise IT governance and alignment with business objectives.
+
+The NIST Cybersecurity Framework provides a risk-based cybersecurity lifecycle model.
+
+CIS Controls deliver prioritized technical security controls for operational defense.
+
+OWASP concentrates specifically on web application security and secure development practices.

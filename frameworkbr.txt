@@ -1,0 +1,27 @@
+Frameworks e OWSAP
+
+Frameworks são ferramentas fundamentais, são estruturas na proteção das informações digitais de diversas organizações.
+
+Cobit
+COBIT é um framework de boas práticas desenvolvido pela ISACA e pelo IT Governance Institute, Fornecendo regras e
+diretrizes de governança e gestão de ti nas empresas. Seu objetivo é ajudar as empresas a alcançarem seus objetivos
+por meio de boas práticas na gestão de governança do TI!
+
+NIST Cybersecurity Framework
+é um conjunto abrangente de várias diretrizes, melhores práticas e padrões de segurança com o objetivo de melhorar
+a postura de segurança cibernética de varias empresas. Nasceu devido a grande massa de ataques cibernéticos
+e necessidade de reforçar a segurança digital como um todo, é a NIST também fornece protocolos muito importantes 
+relacionados com a computação em nuvem, formando diversos pilares dentro da segurança digital, é uma empresa
+governamental estadunidense, servindo como referência mundial em cybersecurity.
+
+Cis Controls
+Center for internet Security Controls, são um conjuntos de práticas de cybersecurity. Esses controles são
+um guia pra ajudar empresas a protegerem seus dados das ameaças cibernética.
+
+OWSAP
+a Open Web Application Security Project é uma ong internacional focada em melhorar a segurança de softwares
+e aplicações, oferecendo uma ampla gama de recursos e ferramentas gratuitas, destinado a melhorar 
+a segurança web de aplicativos e softwares. seu elemento central é a OWASP TOP 10
+uma lista meticulosamente atualizada, com as 10 principais ameaças cibernéticas mais recorrentes
+e riscos de segurança enfrentado por sites e aplicativos, serve como um guia crucial de proteção
+contra ameaças cibernéticas, auxiliando diversas empresas a organizarem suas medidas de segurança.
